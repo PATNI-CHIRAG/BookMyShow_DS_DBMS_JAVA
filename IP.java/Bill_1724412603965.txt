@@ -1,0 +1,9 @@
+Booking_id = 97
+ Movie Id = 5
+ Theatre Id = 104
+ Total Ammunt = 10000.0
+ Seat = 10
+ Seat Type = Diamond Seat
+ date = 2024-08-24
+ Time = 12:00:00
+ Pay Ammount = 10000.0
